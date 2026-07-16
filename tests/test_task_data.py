@@ -13,4 +13,3 @@ def test_multiple_choice_task_round_trip(tmp_path):
     path = tmp_path / "tasks.jsonl"
     save_task_jsonl([sample], str(path))
     assert load_task_jsonl(str(path)) == [sample]
-

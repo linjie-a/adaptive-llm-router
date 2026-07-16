@@ -33,4 +33,3 @@ def test_invalid_confidence_is_rejected():
     }
     with pytest.raises(ValueError):
         PredictionRecord.from_mapping(value)
-

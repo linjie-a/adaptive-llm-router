@@ -15,4 +15,3 @@ def test_ppo_adapter_uses_shared_features():
     router = StableBaselinesPpoRouter(StubModel())
     assert router.route(low) == 1
     assert router.route(high) == 0
-

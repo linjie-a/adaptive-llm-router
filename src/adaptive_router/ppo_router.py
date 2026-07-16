@@ -51,4 +51,3 @@ class StableBaselinesPpoRouter(BaseRouter):
 
         model = PPO.load(path, device=device)
         return cls(model, lambda_large=lambda_large, lambda_latency=lambda_latency, seed=seed)
-

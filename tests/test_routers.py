@@ -25,4 +25,3 @@ def test_reward_charges_large_model_and_sequential_latency():
 def test_invalid_threshold_metric_fails_fast():
     with pytest.raises(ValueError):
         ThresholdRouter(0.5, metric="unknown")
-

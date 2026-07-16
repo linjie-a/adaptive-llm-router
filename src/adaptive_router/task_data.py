@@ -78,4 +78,3 @@ def load_task_jsonl(path: str, split: Optional[str] = None) -> List[MultipleChoi
     if not samples:
         raise ValueError("No task samples found{}".format(" for split '{}'".format(split) if split else ""))
     return samples
-

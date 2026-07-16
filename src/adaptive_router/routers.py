@@ -49,4 +49,3 @@ class ThresholdRouter(BaseRouter):
 
     def metadata(self) -> Dict[str, Any]:
         return {"router": self.name, "threshold": self.threshold, "metric": self.metric}
-

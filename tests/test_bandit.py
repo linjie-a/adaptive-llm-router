@@ -29,4 +29,3 @@ def test_fitted_q_learns_to_escalate_low_confidence_examples():
     ).fit(rows)
     assert router.route(rows[0]) == 1
     assert router.route(rows[-1]) == 0
-

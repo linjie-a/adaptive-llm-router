@@ -21,4 +21,3 @@ class ModelPrediction:
             raise ValueError("entropy must be non-negative")
         if self.output_tokens < 0 or self.latency_ms < 0.0:
             raise ValueError("tokens and latency must be non-negative")
-

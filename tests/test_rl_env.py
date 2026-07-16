@@ -24,4 +24,3 @@ def test_environment_runs_one_cached_episode():
     assert np.allclose(final_observation, np.zeros(4))
     with pytest.raises(RuntimeError):
         env.step(0)
-

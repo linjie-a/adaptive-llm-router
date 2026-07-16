@@ -94,4 +94,3 @@ class CachedRoutingEnv(_EnvBase):
         else:
             observation = self._observation()
         return observation, float(reward), terminated, False, info
-

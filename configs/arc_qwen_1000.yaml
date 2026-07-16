@@ -35,4 +35,3 @@ ppo:
   n_steps: 256
   batch_size: 64
   gamma: 0.0
-
