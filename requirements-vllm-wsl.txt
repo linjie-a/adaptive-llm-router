@@ -1,0 +1,5 @@
+vllm==0.7.3
+transformers==4.48.3
+tokenizers==0.21.0
+huggingface-hub==0.28.1
+numpy==1.26.4

@@ -1,0 +1,34 @@
+{
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "request_count": 40,
+  "concurrency": 4,
+  "wall_seconds": 1.5719532000000527,
+  "requests_per_second": 25.446050175029804,
+  "completion_tokens_per_second": 95.42268815636176,
+  "latency_mean_seconds": 0.15563983999996936,
+  "latency_p50_seconds": 0.13872089999995296,
+  "latency_p95_seconds": 0.30277399999999943,
+  "examples": [
+    {
+      "latency_seconds": 0.28056919999994534,
+      "completion_tokens": 3,
+      "text": "A."
+    },
+    {
+      "latency_seconds": 0.30551489999993464,
+      "completion_tokens": 4,
+      "text": "B. second"
+    },
+    {
+      "latency_seconds": 0.3038169999999809,
+      "completion_tokens": 4,
+      "text": "The correct answer is"
+    },
+    {
+      "latency_seconds": 0.30277399999999943,
+      "completion_tokens": 4,
+      "text": "The fourth option is"
+    }
+  ]
+}

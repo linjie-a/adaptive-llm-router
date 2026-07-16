@@ -1,0 +1,85 @@
+{
+  "comparison_scope": "Same Qwen2.5-0.5B snapshot, prompts, FP16, 16 generated tokens, 64 requests, 3 repeats. Transformers uses static batching; vLLM uses closed-loop concurrent API requests with continuous batching.",
+  "workload_sha256": "ec383b1393d71ec9d628adb7ea5dfca33c76b50b63436f2e090191037c894a91",
+  "transformers_environment": {
+    "python": "3.11.15",
+    "torch": "2.13.0+cu126",
+    "transformers": "4.57.6",
+    "cuda_runtime": "12.6",
+    "gpu": "NVIDIA GeForce RTX 2080"
+  },
+  "vllm_environment": {
+    "python": "WSL vLLM service",
+    "vllm": "0.7.3",
+    "torch": "2.5.1+cu124",
+    "cuda_runtime": "12.4",
+    "gpu": "NVIDIA GeForce RTX 2080",
+    "served_root": "Qwen/Qwen2.5-0.5B-Instruct@7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "rows": [
+    {
+      "parallelism": 1,
+      "transformers_requests_per_second": 1.555845451235057,
+      "vllm_requests_per_second": 2.8796391987494077,
+      "same_parallelism_throughput_speedup": 1.8508517002530684,
+      "vllm_vs_transformers_batch1_speedup": 1.8508517002530684,
+      "transformers_token_per_second": 24.893527219760912,
+      "vllm_token_per_second": 46.07422717999052,
+      "transformers_latency_mean_ms": 642.7293046874898,
+      "vllm_latency_mean_ms": 347.13681093750637,
+      "transformers_latency_p95_ms": 671.1385999997219,
+      "vllm_latency_p95_ms": 367.2580000002199
+    },
+    {
+      "parallelism": 4,
+      "transformers_requests_per_second": 5.740224308332993,
+      "vllm_requests_per_second": 10.519662889411629,
+      "same_parallelism_throughput_speedup": 1.8326222677640662,
+      "vllm_vs_transformers_batch1_speedup": 6.7613803678642626,
+      "transformers_token_per_second": 91.8435889333279,
+      "vllm_token_per_second": 168.31460623058607,
+      "transformers_latency_mean_ms": 697.4190500000171,
+      "vllm_latency_mean_ms": 379.6329661458226,
+      "transformers_latency_p95_ms": 822.8895999995984,
+      "vllm_latency_p95_ms": 407.3957000000519
+    },
+    {
+      "parallelism": 8,
+      "transformers_requests_per_second": 11.619350556633176,
+      "vllm_requests_per_second": 19.465114302111203,
+      "same_parallelism_throughput_speedup": 1.6752325534234864,
+      "vllm_vs_transformers_batch1_speedup": 12.510956204974896,
+      "transformers_token_per_second": 185.9096089061308,
+      "vllm_token_per_second": 311.44182883377925,
+      "transformers_latency_mean_ms": 688.5665375000372,
+      "vllm_latency_mean_ms": 409.2033151041458,
+      "transformers_latency_p95_ms": 710.8235000000604,
+      "vllm_latency_p95_ms": 442.9086999998617
+    },
+    {
+      "parallelism": 16,
+      "transformers_requests_per_second": 21.98949130976242,
+      "vllm_requests_per_second": 36.22341566650884,
+      "same_parallelism_throughput_speedup": 1.6473057587479139,
+      "vllm_vs_transformers_batch1_speedup": 23.28214260468742,
+      "transformers_token_per_second": 351.83186095619874,
+      "vllm_token_per_second": 579.5746506641415,
+      "transformers_latency_mean_ms": 727.8741416666131,
+      "vllm_latency_mean_ms": 435.74095520835004,
+      "transformers_latency_p95_ms": 773.4150999999656,
+      "vllm_latency_p95_ms": 454.2028000000755
+    }
+  ],
+  "headline": {
+    "single_request_throughput_speedup": 1.8508517002530684,
+    "single_request_p95_latency_reduction": 0.4527836724033276,
+    "max_parallelism": 16,
+    "max_parallelism_same_level_speedup": 1.6473057587479139,
+    "max_parallelism_vs_transformers_batch1_speedup": 23.28214260468742,
+    "max_parallelism_p95_latency_reduction": 0.41273088668672786,
+    "best_vllm_parallelism": 16,
+    "vllm_vs_transformers_batch1_speedup": 23.28214260468742,
+    "best_same_parallelism_level": 1,
+    "best_same_parallelism_throughput_speedup": 1.8508517002530684
+  }
+}

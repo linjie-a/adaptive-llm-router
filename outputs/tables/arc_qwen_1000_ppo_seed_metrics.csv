@@ -1,0 +1,10 @@
+accuracy,average_latency_ms,average_output_tokens,checkpoint,escalation_rate,lambda_large,lambda_latency,normalized_compute_cost,router,sample_count,seed
+0.7566666666666667,129.3746499992752,2.0,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.050_seed_42,1.0,0.05,0.05,1.3333333333333333,rl_ppo,300,42
+0.7566666666666667,129.3746499992752,2.0,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.050_seed_43,1.0,0.05,0.05,1.3333333333333333,rl_ppo,300,43
+0.7566666666666667,129.3746499992752,2.0,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.050_seed_44,1.0,0.05,0.05,1.3333333333333333,rl_ppo,300,44
+0.72,105.72868966769117,1.7,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.150_seed_42,0.7,0.15,0.05,1.0333333333333334,rl_ppo,300,42
+0.71,102.92605466733221,1.66,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.150_seed_43,0.66,0.15,0.05,0.9933333333333333,rl_ppo,300,43
+0.7133333333333334,104.5354633339836,1.6833333333333333,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.150_seed_44,0.6833333333333333,0.15,0.05,1.0166666666666666,rl_ppo,300,44
+0.64,80.76215233304538,1.38,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.300_seed_42,0.38,0.3,0.05,0.7133333333333334,rl_ppo,300,42
+0.62,75.22081666664842,1.3133333333333332,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.300_seed_43,0.31333333333333335,0.3,0.05,0.6466666666666666,rl_ppo,300,43
+0.64,79.72639899991918,1.37,outputs\checkpoints\arc_qwen_1000_ppo\ppo_lambda_0.300_seed_44,0.37,0.3,0.05,0.7033333333333333,rl_ppo,300,44

@@ -1,0 +1,29 @@
+experiment:
+  seed: 42
+  train_split: train
+  evaluation_split: test
+
+data:
+  predictions_path: data/predictions/demo_predictions.jsonl
+
+cost:
+  small_model_units: 1.0
+  large_model_units: 3.0
+
+routing:
+  threshold_metric: confidence
+  threshold_values: [0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90]
+
+reward:
+  correctness_reward: 1.0
+  lambda_large_values: [0.05, 0.15, 0.30]
+  lambda_latency: 0.05
+  latency_reference_ms: 500.0
+
+bandit:
+  algorithm: fitted_q
+  l2: 0.01
+  epochs: 80
+  learning_rate: 0.04
+  baseline_momentum: 0.95
+  probability_threshold: 0.50

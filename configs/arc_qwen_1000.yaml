@@ -1,0 +1,38 @@
+experiment:
+  seed: 42
+  train_split: train
+  evaluation_split: test
+
+data:
+  predictions_path: data/predictions/arc_qwen_1000_predictions.jsonl
+
+cost:
+  small_model_units: 0.5
+  large_model_units: 1.5
+
+routing:
+  threshold_metric: confidence
+  threshold_values: [0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90, 0.95]
+
+reward:
+  correctness_reward: 1.0
+  lambda_large_values: [0.05, 0.15, 0.30]
+  lambda_latency: 0.05
+  latency_reference_ms: 2000.0
+
+bandit:
+  algorithm: fitted_q
+  l2: 0.01
+  epochs: 100
+  learning_rate: 0.03
+  baseline_momentum: 0.95
+  probability_threshold: 0.50
+
+ppo:
+  seeds: [42, 43, 44]
+  total_timesteps: 30000
+  learning_rate: 0.0003
+  n_steps: 256
+  batch_size: 64
+  gamma: 0.0
+
